@@ -1,0 +1,515 @@
+/* Forecasting Analysis Styles */
+
+.forecasting-analysis {
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.forecast-loading,
+.forecast-error {
+  padding: 30px;
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+}
+
+.forecast-error {
+  color: #d32f2f;
+  background: #ffebee;
+  border-left: 4px solid #d32f2f;
+}
+
+/* Header Section */
+.forecast-header {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+}
+
+.forecast-header h3 {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.forecast-subtitle {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Metric Selector */
+.metric-selector {
+  margin-bottom: 25px;
+  padding: 15px 0;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.metric-selector h4 {
+  margin: 0 0 15px 0;
+  font-size: 14px;
+  color: #333;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metric-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.metric-btn {
+  padding: 10px 16px;
+  border: 2px solid #ddd;
+  background: white;
+  color: #555;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.metric-btn:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.metric-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+/* Forecast Chart Section */
+.forecast-chart-section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.forecast-chart-section h4 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.confidence-selector {
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+.confidence-selector label {
+  font-weight: 600;
+}
+
+.no-data {
+  padding: 40px;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Forecast Table Section */
+.forecast-table-section {
+  margin-bottom: 30px;
+}
+
+.forecast-table-section h4 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.table-container {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.forecast-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.forecast-table thead {
+  background: #f5f5f5;
+  border-bottom: 2px solid #ddd;
+}
+
+.forecast-table th {
+  padding: 12px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.forecast-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+.forecast-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.forecast-row .period {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.forecast-row .value {
+  font-family: 'Courier New', monospace;
+  text-align: right;
+}
+
+.forecast-row .forecast-val {
+  color: #667eea;
+  font-weight: 500;
+}
+
+.forecast-row .ml-val {
+  color: #764ba2;
+}
+
+.forecast-row .final-val {
+  color: #2e7d32;
+  background: #f1f8e9;
+  border-radius: 3px;
+}
+
+.forecast-row .lower-val {
+  color: #ff6f00;
+}
+
+.forecast-row .upper-val {
+  color: #d32f2f;
+}
+
+.forecast-row .range-val {
+  color: #1976d2;
+  font-weight: 500;
+}
+
+.forecast-row .change-val {
+  font-weight: 600;
+}
+
+.forecast-row .change-val.positive {
+  color: #2e7d32;
+}
+
+.forecast-row .change-val.negative {
+  color: #d32f2f;
+}
+
+.forecast-row .change-val.neutral {
+  color: #666;
+}
+
+/* Trend Analysis Section */
+.trend-analysis-section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(135deg, #f0f7ff 0%, #e8f4f8 100%);
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.trend-analysis-section h4 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.trend-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.trend-card {
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  border-top: 3px solid #667eea;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.trend-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+.trend-card h5 {
+  margin: 0 0 12px 0;
+  color: #666;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.trend-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 8px;
+}
+
+.trend-detail {
+  margin: 0;
+  color: #888;
+  font-size: 11px;
+}
+
+/* Statistical Summary Section */
+.statistical-summary-section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.statistical-summary-section h4 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.stat-card {
+  padding: 15px;
+  background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+  border-radius: 6px;
+  border-left: 3px solid #667eea;
+  text-align: center;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Forecast Insights Section */
+.forecast-insights {
+  margin-bottom: 30px;
+}
+
+.forecast-insights h4 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.insight-card {
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #667eea;
+}
+
+.insight-card.strengths {
+  border-left-color: #2e7d32;
+}
+
+.insight-card.limitations {
+  border-left-color: #d32f2f;
+}
+
+.insight-card.recommendations {
+  border-left-color: #f57c00;
+}
+
+.insight-card h5 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.insight-card ul {
+  margin: 0;
+  padding-left: 20px;
+  list-style: disc;
+}
+
+.insight-card li {
+  margin-bottom: 8px;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Data Quality Section */
+.data-quality {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.data-quality h4 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.quality-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.quality-card {
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border-top: 3px solid #667eea;
+}
+
+.quality-label {
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.quality-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 5px;
+  font-family: 'Courier New', monospace;
+}
+
+.quality-detail {
+  font-size: 11px;
+  color: #999;
+}
+
+/* Forecast Footer */
+.forecast-footer {
+  padding: 20px;
+  background: #f0f0f0;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.forecast-footer .note {
+  margin: 0;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .metric-buttons {
+    flex-direction: column;
+  }
+
+  .metric-btn {
+    width: 100%;
+  }
+
+  .methodology-grid,
+  .insights-grid,
+  .quality-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .forecast-table {
+    font-size: 11px;
+  }
+
+  .forecast-table th,
+  .forecast-table td {
+    padding: 8px;
+  }
+
+  .forecast-header h3 {
+    font-size: 16px;
+  }
+
+  .methodology-section,
+  .data-quality,
+  .forecast-chart-section {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .forecasting-analysis {
+    padding: 10px;
+  }
+
+  .forecast-header {
+    padding: 15px;
+  }
+
+  .quality-value {
+    font-size: 18px;
+  }
+
+  .forecast-table {
+    font-size: 10px;
+  }
+
+  .forecast-table th,
+  .forecast-table td {
+    padding: 5px;
+  }
+}
