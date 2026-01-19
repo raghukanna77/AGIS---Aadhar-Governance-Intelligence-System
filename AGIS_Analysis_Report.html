@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGIS - Aadhaar Governance Intelligence System - Analysis Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #667eea;
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #764ba2;
+            margin-top: 40px;
+            padding: 10px;
+            background: #f5f5f5;
+            border-left: 5px solid #764ba2;
+        }
+        .section {
+            margin: 30px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95em;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #667eea;
+            color: white;
+            font-weight: bold;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .critical {
+            background-color: #ffe5e5;
+            color: #dc3545;
+            font-weight: bold;
+        }
+        .high {
+            background-color: #fff3e0;
+            color: #fd7e14;
+            font-weight: bold;
+        }
+        .medium {
+            background-color: #fffde7;
+            color: #ffc107;
+            font-weight: bold;
+        }
+        .good {
+            background-color: #e8f5e9;
+            color: #28a745;
+            font-weight: bold;
+        }
+        .metric-card {
+            background: #f9f9f9;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+            display: inline-block;
+            min-width: 300px;
+        }
+        .metric-label {
+            color: #666;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+        .metric-value {
+            font-size: 1.8em;
+            color: #667eea;
+            font-weight: bold;
+        }
+        .insight {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .alert {
+            background: #ffebee;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .stat-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏛️ AGIS - Aadhaar Governance Intelligence System</h1>
+        <p style="text-align: center; font-size: 1.1em; color: #666;">Decision-Ready Governance Intelligence for Digital Public Infrastructure</p>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-label">Regions Monitored</div>
+                <div class="stat-value">12</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Enrolment Records</div>
+                <div class="stat-value">72</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Demographic Records</div>
+                <div class="stat-value">90</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Biometric Records</div>
+                <div class="stat-value">60</div>
+            </div>
+        </div>
+
+        <h2>📊 1. SILENT FAILURES ANALYSIS</h2>
+        <p>Detects regions where Aadhaar activity is significantly below baseline despite high population dependency, but no explicit failure logs exist.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Region</th>
+                    <th>Silent Failure Score</th>
+                    <th>Severity</th>
+                    <th>Latest Enrolment</th>
+                    <th>Baseline</th>
+                    <th>Enrolment Gap</th>
+                    <th>Population Served (M)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>South-03</strong></td>
+                    <td>0.640</td>
+                    <td class="critical">CRITICAL</td>
+                    <td>750</td>
+                    <td>833</td>
+                    <td>-83</td>
+                    <td>5.0</td>
+                </tr>
+                <tr>
+                    <td><strong>South-02</strong></td>
+                    <td>0.627</td>
+                    <td class="critical">CRITICAL</td>
+                    <td>980</td>
+                    <td>1,050</td>
+                    <td>-70</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td><strong>West-02</strong></td>
+                    <td>0.616</td>
+                    <td class="critical">CRITICAL</td>
+                    <td>950</td>
+                    <td>988</td>
+                    <td>-38</td>
+                    <td>6.0</td>
+                </tr>
+                <tr>
+                    <td><strong>East-02</strong></td>
+                    <td>0.603</td>
+                    <td class="critical">CRITICAL</td>
+                    <td>1,000</td>
+                    <td>1,008</td>
+                    <td>-8</td>
+                    <td>10.0</td>
+                </tr>
+                <tr>
+                    <td><strong>Central-01</strong></td>
+                    <td>0.602</td>
+                    <td class="critical">CRITICAL</td>
+                    <td>820</td>
+                    <td>823</td>
+                    <td>-3</td>
+                    <td>8.3</td>
+                </tr>
+                <tr>
+                    <td><strong>West-01</strong></td>
+                    <td>0.600</td>
+                    <td class="high">HIGH</td>
+                    <td>1,500</td>
+                    <td>1,491</td>
+                    <td>8</td>
+                    <td>12.3</td>
+                </tr>
+                <tr>
+                    <td><strong>East-03</strong></td>
+                    <td>0.575</td>
+                    <td class="high">HIGH</td>
+                    <td>350</td>
+                    <td>371</td>
+                    <td>-21</td>
+                    <td>4.2</td>
+                </tr>
+                <tr>
+                    <td><strong>North-03</strong></td>
+                    <td>0.511</td>
+                    <td class="high">HIGH</td>
+                    <td>490</td>
+                    <td>506</td>
+                    <td>-16</td>
+                    <td>3.3</td>
+                </tr>
+                <tr>
+                    <td><strong>East-01</strong></td>
+                    <td>0.468</td>
+                    <td class="high">HIGH</td>
+                    <td>880</td>
+                    <td>875</td>
+                    <td>5</td>
+                    <td>9.5</td>
+                </tr>
+                <tr>
+                    <td><strong>South-01</strong></td>
+                    <td>0.419</td>
+                    <td class="high">HIGH</td>
+                    <td>1,180</td>
+                    <td>1,213</td>
+                    <td>-33</td>
+                    <td>6.7</td>
+                </tr>
+                <tr>
+                    <td><strong>North-02</strong></td>
+                    <td>0.314</td>
+                    <td class="medium">MEDIUM</td>
+                    <td>800</td>
+                    <td>803</td>
+                    <td>-3</td>
+                    <td>3.1</td>
+                </tr>
+                <tr>
+                    <td><strong>North-01</strong></td>
+                    <td>0.254</td>
+                    <td class="medium">MEDIUM</td>
+                    <td>1,250</td>
+                    <td>1,208</td>
+                    <td>41</td>
+                    <td>2.5</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>💪 2. SERVICE RESILIENCE INTELLIGENCE (SRI)</h2>
+        <p>Measures infrastructure recovery speed, system robustness, and resilience against stress events.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Region</th>
+                    <th>SRI Score</th>
+                    <th>Resilience</th>
+                    <th>Stress Duration (Months)</th>
+                    <th>Recovery Time (Months)</th>
+                    <th>Baseline Failure Rate</th>
+                    <th>Current Failure Rate</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>South-01</strong></td>
+                    <td>0.258</td>
+                    <td class="good">GOOD</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>0.0365</td>
+                    <td>0.0517</td>
+                </tr>
+                <tr>
+                    <td><strong>North-02</strong></td>
+                    <td>0.333</td>
+                    <td class="good">GOOD</td>
+                    <td>4</td>
+                    <td>4</td>
+                    <td>0.0670</td>
+                    <td>0.1034</td>
+                </tr>
+                <tr>
+                    <td><strong>North-01</strong></td>
+                    <td>0.386</td>
+                    <td class="good">GOOD</td>
+                    <td>9</td>
+                    <td>2</td>
+                    <td>0.0541</td>
+                    <td>0.0732</td>
+                </tr>
+                <tr>
+                    <td><strong>East-01</strong></td>
+                    <td>0.433</td>
+                    <td class="good">FAIR</td>
+                    <td>6</td>
+                    <td>3</td>
+                    <td>0.0601</td>
+                    <td>0.0833</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="insight">
+            <strong>Overall System Resilience Score: 0.352 (GOOD)</strong>
+            <p>The system demonstrates good resilience capabilities with most regions maintaining normal operations. East-01 requires infrastructure upgrades for improved recovery time (currently 3 months). Recommendation: Implement system redundancy and auto-scaling policies.</p>
+        </div>
+
+        <h2>⚙️ 3. BOTTLENECK ANALYSIS</h2>
+        <p>Identifies capacity constraints and processing delays across regions.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Region</th>
+                    <th>Bottleneck Score</th>
+                    <th>Severity</th>
+                    <th>Processing Delay (Months)</th>
+                    <th>Mobile Van Visits</th>
+                    <th>Capacity Utilization</th>
+                    <th>Recommendation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Central-01</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>8</td>
+                    <td>485.8</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>East-01</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>10</td>
+                    <td>571.4</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>East-02</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>11</td>
+                    <td>545.5</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>East-03</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>269.1</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>North-01</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>12</td>
+                    <td>496.6</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>North-02</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>7</td>
+                    <td>435.7</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>North-03</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>5</td>
+                    <td>493.4</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>South-01</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>13</td>
+                    <td>535.7</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>South-02</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>9</td>
+                    <td>428.6</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>South-03</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>6</td>
+                    <td>360.0</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>West-01</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>16</td>
+                    <td>536.3</td>
+                    <td>Adequate</td>
+                </tr>
+                <tr>
+                    <td><strong>West-02</strong></td>
+                    <td>0.067</td>
+                    <td class="good">LOW</td>
+                    <td>1</td>
+                    <td>9</td>
+                    <td>455.3</td>
+                    <td>Adequate</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="insight">
+            <strong>Good News:</strong> All regions show LOW bottleneck severity with adequate processing capacity. Mobile van infrastructure is operating efficiently across all 12 regions.
+        </div>
+
+        <h2>🎯 4. GOVERNANCE INSIGHTS & POLICY RECOMMENDATIONS</h2>
+        
+        <h3>Critical Governance Alerts (P1 Priority)</h3>
+        <div class="alert">
+            <strong>South-03:</strong> Silent Service Failure Detected - Region showing 83 monthly enrolment shortfall despite 5.0M population dependency. <strong>Action:</strong> Initiate governance review and root cause analysis.
+        </div>
+        <div class="alert">
+            <strong>South-02:</strong> Silent Service Failure Detected - Region showing 70 monthly enrolment shortfall despite 7.2M population dependency. <strong>Action:</strong> Initiate governance review and root cause analysis.
+        </div>
+        <div class="alert">
+            <strong>West-02:</strong> Silent Service Failure Detected - Region showing 38 monthly enrolment shortfall despite 6.0M population dependency. <strong>Action:</strong> Initiate governance review and root cause analysis.
+        </div>
+        <div class="alert">
+            <strong>East-02:</strong> Silent Service Failure Detected - Region showing 8 monthly enrolment shortfall despite 10.0M population dependency. <strong>Action:</strong> Initiate governance review and root cause analysis.
+        </div>
+        <div class="alert">
+            <strong>Central-01:</strong> Silent Service Failure Detected - Region showing 3 monthly enrolment shortfall despite 8.3M population dependency. <strong>Action:</strong> Initiate governance review and root cause analysis.
+        </div>
+
+        <h3>Capacity Planning Recommendations</h3>
+        <div class="insight">
+            <strong>East-01 Infrastructure Upgrade:</strong> System stress recovery time is 3 months, indicating potential infrastructure constraints. 
+            <p><strong>Recommended Action:</strong> Upgrade infrastructure or increase redundancy</p>
+            <p><strong>Budget Implication:</strong> Capital expenditure request</p>
+        </div>
+
+        <h3>Stakeholder Engagement Strategy</h3>
+        <p>All 12 regions show below-baseline demographic participation indicating engagement gaps. Recommended actions for all regions:</p>
+        <ul>
+            <li><strong>Target Audience:</strong> Unserviced demographic groups</li>
+            <li><strong>Action:</strong> Launch awareness and acceptance campaign</li>
+            <li><strong>Justification:</strong> Below-baseline demographic participation indicates engagement gap</li>
+            <li><strong>Suggested Channels:</strong>
+                <ul>
+                    <li>Community centers</li>
+                    <li>NGO partnerships</li>
+                    <li>Local governance bodies</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>📈 EXECUTIVE SUMMARY</h2>
+        
+        <div class="metric-card">
+            <div class="metric-label">Overall System Health</div>
+            <div class="metric-value" style="color: #28a745;">STABLE</div>
+        </div>
+
+        <div class="metric-card">
+            <div class="metric-label">Critical Issues Identified</div>
+            <div class="metric-value" style="color: #dc3545;">5</div>
+        </div>
+
+        <div class="metric-card">
+            <div class="metric-label">Resilience Score</div>
+            <div class="metric-value" style="color: #667eea;">0.352 (GOOD)</div>
+        </div>
+
+        <div class="metric-card">
+            <div class="metric-label">Bottleneck Status</div>
+            <div class="metric-value" style="color: #28a745;">ALL CLEAR</div>
+        </div>
+
+        <div class="insight" style="margin-top: 30px;">
+            <h3>Key Findings:</h3>
+            <ol>
+                <li><strong>Silent Failures Detected:</strong> 5 regions (South-03, South-02, West-02, East-02, Central-01) show CRITICAL-level silent failures indicating service accessibility gaps.</li>
+                <li><strong>System Resilience is Good:</strong> Overall resilience score of 0.352 indicates the system can recover from stress events, but East-01 requires infrastructure upgrades.</li>
+                <li><strong>Capacity is Adequate:</strong> All regions show LOW bottleneck severity with sufficient mobile van coverage for current demand.</li>
+                <li><strong>Demographic Engagement Gap:</strong> All regions show below-baseline demographic participation, requiring targeted awareness campaigns.</li>
+                <li><strong>Population-Dependent Service Risk:</strong> High-population regions (West-01: 12.3M, East-02: 10M, Central-01: 8.3M) show elevated risk despite relatively low absolute enrolment shortfalls.</li>
+            </ol>
+        </div>
+
+        <div class="insight" style="background: #f0f4ff; border-left-color: #667eea;">
+            <h3>Recommended Next Steps:</h3>
+            <ol>
+                <li>Launch root cause analysis in the 5 CRITICAL regions</li>
+                <li>Implement infrastructure upgrades in East-01</li>
+                <li>Design and execute demographic engagement campaigns across all regions</li>
+                <li>Establish quarterly monitoring of silent failure metrics</li>
+                <li>Review policy interventions with state-level governance bodies</li>
+            </ol>
+        </div>
+
+        <div class="footer">
+            <p>AGIS - Aadhaar Governance Intelligence System v1.0</p>
+            <p>Report Generated: January 14, 2026 | Analysis Period: Jan 2023 - Jun 2023</p>
+            <p>Monitoring 12 regions | 72 Enrolment records | 90 Demographic records | 60 Biometric records</p>
+        </div>
+    </div>
+</body>
+</html>
