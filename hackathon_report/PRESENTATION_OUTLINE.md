@@ -1,0 +1,1 @@
+cd d:\uidai\backend && python flask_api.py
