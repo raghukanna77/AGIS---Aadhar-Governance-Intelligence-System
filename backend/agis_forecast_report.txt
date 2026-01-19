@@ -1,0 +1,123 @@
+
++======================================================================+
+|           AGIS HYBRID FORECAST REPORT                              |
+|        Statistical (70%) + ML Correction (30%)                     |
++======================================================================+
+
+EXECUTIVE SUMMARY
+-----------------
+This forecast combines proven statistical methods with machine learning
+to predict Aadhaar enrollments. We use statistical methods as PRIMARY
+(70% confidence) and ML as SECONDARY enhancement (30% confidence).
+
+FORECAST DETAILS
+----------------
+Periods: 6 months ahead
+Method: Holt-Winters
+ML Trained: True
+Confidence Level: 95%
+
+FORECAST VALUES (What to expect)
+--------------------------------
+
+2024-12:
+  Statistical Forecast: 11,403
+  ML Correction:        -4,102
+  ────────────────────────
+  EXPECTED (use this):  6,751
+  Confidence Band:      [5,135 — 8,368]
+
+2025-01:
+  Statistical Forecast: 11,230
+  ML Correction:        -4,102
+  ────────────────────────
+  EXPECTED (use this):  6,630
+  Confidence Band:      [4,344 — 8,917]
+
+2025-03:
+  Statistical Forecast: 11,566
+  ML Correction:        -4,131
+  ────────────────────────
+  EXPECTED (use this):  6,857
+  Confidence Band:      [4,056 — 9,657]
+
+2025-03:
+  Statistical Forecast: 12,276
+  ML Correction:        -4,131
+  ────────────────────────
+  EXPECTED (use this):  7,354
+  Confidence Band:      [4,120 — 10,587]
+
+2025-04:
+  Statistical Forecast: 11,765
+  ML Correction:        -4,131
+  ────────────────────────
+  EXPECTED (use this):  6,996
+  Confidence Band:      [3,381 — 10,612]
+
+2025-05:
+  Statistical Forecast: 12,023
+  ML Correction:        -4,131
+  ────────────────────────
+  EXPECTED (use this):  7,177
+  Confidence Band:      [3,217 — 11,137]
+
+
+CONFIDENCE ANALYSIS (Why believe this?)
+---------------------------------------
+[+] Statistical Method: PROVEN
+  - Method: Holt-Winters
+  - Captures: Trends and seasonality in historical patterns
+  - Reliability: 70% (backed by 50+ years of time series theory)
+
+[+] ML Correction: ADAPTIVE
+  - Method: XGBoost residual learning
+  - Captures: Non-linear patterns statistical methods miss
+  - Reliability: 30% (data-driven, but small sample)
+
+
+HISTORICAL CONTEXT
+------------------
+Recent Average (6m):    10,316
+Historical Volatility:  825 (std dev)
+
+
+VALIDATION METRICS (How accurate was it?)
+------------------------------------------
+Mean Absolute Error (MAE):        3,130
+Root Mean Squared Error (RMSE):   3,162
+Mean Absolute % Error (MAPE):     0.31%
+Predictions within bounds:        50.0%
+Forecast Bias:                    -3,130
+
+
+LIMITATIONS & WARNINGS
+----------------------
+WARNING: This forecast assumes:
+    1. Aadhaar operations continue normally (no lockdowns)
+    2. Policy changes are not major
+    3. Seasonal patterns from past 24 months continue
+    4. Data quality remains consistent
+
+WARNING: This forecast CANNOT predict:
+    1. Sudden policy changes
+    2. System outages or failures
+    3. External economic shocks
+    4. New competitor/alternative systems
+
+ACTIONS IF REALITY DIVERGES
+---------------------------
+If actual values differ by >10% from forecast:
+1. Check data quality (no recording errors?)
+2. Identify external factors (policy change? promotion?)
+3. Notify AGIS data team for model recalibration
+4. Use recent trend instead of forecast until updated
+
+CONTACTS
+--------
+AGIS Forecasting: agis-team@uidai.gov.in
+Data Issues: data-quality@uidai.gov.in
+Model Retraining: analytics@uidai.gov.in
+
+Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} UTC
+=====================================================================
